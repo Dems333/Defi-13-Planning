@@ -1,0 +1,20 @@
+{
+  "name": "planning-epsi",
+  "version": "1.0.0",
+  "description": "Electron app opening CAS in a secured webview with a loading overlay",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-packager . planning-epsi --platform=win32 --arch=x64 --out=dist --overwrite --asar",
+    "test": "jest --passWithNoTests"
+  },
+  "devDependencies": {
+    "electron": "^25.0.0",
+    "electron-packager": "^17.1.0",
+    "jest": "^29.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "verbose": true
+  }
+}
